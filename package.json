@@ -52,7 +52,7 @@
   "devDependencies": {
     "@babel/core": "^7.22.9",
     "@babel/preset-env": "^7.22.9",
-    "@commitlint/cli": "^17.6.7",
+    "@commitlint/cli": "^20.4.3",
     "@commitlint/config-conventional": "^17.6.7",
     "@lerna-lite/cli": "^4.10.5",
     "@lerna-lite/list": "^4.10.5",
