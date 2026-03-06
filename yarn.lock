@@ -8993,11 +8993,11 @@ __metadata:
   linkType: hard
 
 "@standardnotes/spreadsheets@npm:^1.8.13":
-  version: 1.8.13
-  resolution: "@standardnotes/spreadsheets@npm:1.8.13"
+  version: 1.8.14
+  resolution: "@standardnotes/spreadsheets@npm:1.8.14"
   dependencies:
     "@standardnotes/component-relay": "github:standardnotes/component-relay#893561d2dc72cd3c66f071b3a509b8b7dcd721de"
-  checksum: 318abfedb7edcc7ea13cd7ad5d0e89f111b412e4716fad5f9f0fb1928215615552181c784ede45f80493dea85b6c2149aa76f0e896bfe4f00caa27c346ce7813
+  checksum: 158ada88c34fdd782fd652a8f3b4affea14b105c69c54026533c41d5496fb3a1fefa769c26b3791dc8e90f1900e484943cbb2deba529b57a3459265f659ae94f
   languageName: node
   linkType: hard
 
