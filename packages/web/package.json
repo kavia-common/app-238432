@@ -114,7 +114,7 @@
     "@lexical/list": "0.38.1",
     "@lexical/react": "0.38.1",
     "@lexical/rich-text": "0.38.1",
-    "@lexical/utils": "0.38.1",
+    "@lexical/utils": "0.41.0",
     "@radix-ui/react-slot": "^1.0.1",
     "@react-pdf/renderer": "^4.3.0",
     "comlink": "^4.4.1",
